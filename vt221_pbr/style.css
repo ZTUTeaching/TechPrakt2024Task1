@@ -1,0 +1,14 @@
+p, h1{
+    margin: 30px;
+}
+p{
+    font-size: 20px;
+}
+.picture_size{
+    width: 400px;
+    height: 200px;
+    margin: 30px 30px 30px 500px;
+}
+body{
+    background-color: aqua;
+}
