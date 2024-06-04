@@ -1,0 +1,15 @@
+div.user {
+
+    border:10px solid black;
+    padding:15px;
+}
+
+div.user div {
+
+    cursor: pointer;
+}
+
+div.user.selected {
+
+    background-color: greenyellow;
+}
