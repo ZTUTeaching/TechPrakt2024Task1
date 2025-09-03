@@ -37,7 +37,15 @@ let arr = [
         "name": "Sergiy",
         "age": 19,
         "title": "description"
-    },
+},{
+    "name": "Yuri",
+        "age": 19,
+        "title": "description"
+    },{
+        "name": "Yuri",
+        "age": 19,
+        "title": "description"
+},
 ];
 
 class UserPanels {
