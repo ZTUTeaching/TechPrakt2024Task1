@@ -1,43 +1,49 @@
 let arr = [
     {
-        "name": "Petro",
-        "age": 19,
-        "title": "description"
+        name: "Petro",
+        age: 19,
+        title: "Frontend developer who enjoys working with React and modern UI design."
     },
     {
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
+        name: "Sergiy",
+        age: 21,
+        title: "Backend developer specializing in Node.js and REST API development."
     },
     {
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
-    }, {
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
-    }, {
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
-    },{
-        "name": "Sergiy",
-        "age": 19,
-        "title": "description"
+        name: "Andriy",
+        age: 20,
+        title: "Fullstack developer with experience in MERN stack projects."
     },
+    {
+        name: "Mykola",
+        age: 22,
+        title: "DevOps enthusiast working with Docker and cloud services."
+    },
+    {
+        name: "Dmytro",
+        age: 19,
+        title: "C# developer building ASP.NET Web API applications."
+    },
+    {
+        name: "Oleksandr",
+        age: 23,
+        title: "Mobile developer creating Android apps with Kotlin."
+    },
+    {
+        name: "Ivan",
+        age: 20,
+        title: "Python developer focused on automation and data processing."
+    },
+    {
+        name: "Roman",
+        age: 24,
+        title: "Software engineer interested in system architecture and clean code."
+    },
+    {
+        name: "Vladyslav",
+        age: 19,
+        title: "Student of Software Engineering building web projects and Telegram bots."
+    }
 ];
 
 class UserPanels {
